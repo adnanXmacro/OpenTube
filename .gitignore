@@ -1,0 +1,35 @@
+node_modules/
+.next/
+out/
+build/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+next-env.d.ts
+__pycache__/
+*.pyc
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.jks
+*.keystore
+# generated copies (filled by Gradle from backend/upstream and dashboard/out)
+android/app/src/main/python/moviebox_api_server.py
+android/app/src/main/python/moviebox_api/
+android/app/src/main/assets/www/
+
+# embedded upstream clone (not part of this repo)
+backend/upstream/
+
+# local/tooling noise and old backups
+.pocketdev/
+attachments/
+extracted_openstream/
